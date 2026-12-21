@@ -42,7 +42,7 @@ Set the plugin's slug, which is also its text domain:
 \Tangible\PackageTranslations\PackageTranslations::register( __DIR__ . '/jetpack_vendor/i18n-map.php' );
 ```
 
-A missing or malformed map does nothing. `PackageTranslations::alias( $package_domain, $plugin_domain, 'plugins', $version )` adds one alias by hand.
+A missing or malformed map does nothing. `PackageTranslations::alias( $package_domain, $plugin_domain, 'plugins', $version )` adds one alias by hand. `PackageTranslations::plugin_domain( $package_domain )` returns the plugin domain a package domain reads from, or null.
 
 ## Use by a package
 
